@@ -4,8 +4,8 @@ public class Lanzador : MonoBehaviour
 {
     private AccionesJuego controles;
 
-    [SerializeField] AudioClip sonidoDisparo;
-    [SerializeField] ParticleSystem efectoDisparo;
+    //[SerializeField] AudioClip sonidoDisparo;
+    //[SerializeField] ParticleSystem efectoDisparo;
     [SerializeField]GameObject proyectil;
     [SerializeField] float shootingForce;
     [SerializeField] float distanceDirection;
@@ -38,8 +38,8 @@ void JugadorDispara(InputAction.CallbackContext context)
         proyectilDisparado.transform.rotation = Quaternion.LookRotation(direccionDisparo);
         proyectilDisparado.transform.position = puntoOrigen;
         proyectilDisparado.GetComponent<Rigidbody>().AddForce(direccionDisparo * shootingForce, ForceMode.Impulse);
-        AudioSource.PlayClipAtPoint(sonidoDisparo, puntoOrigen);
-        efectoDisparo.transform.position = puntoOrigen;
+       // AudioSource.PlayClipAtPoint(sonidoDisparo, puntoOrigen);
+       // efectoDisparo.transform.position = puntoOrigen;
 
     }
     

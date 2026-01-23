@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2588616344386064684}
   - component: {fileID: 4535655647612516297}
+  - component: {fileID: 164225291754073835}
   m_Layer: 0
   m_Name: SM_Aluminum_Can_01_Closed 1
   m_TagString: Untagged
@@ -62,6 +63,18 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &164225291754073835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2588616344386064687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97745d968aec4c54fac708ee5a5ec958, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &4439779691363027898
 PrefabInstance:
   m_ObjectHideFlags: 0
